@@ -1,0 +1,3 @@
+[submodule "Thirdparty/HighFive"]
+	path = Thirdparty/HighFive
+	url = https://github.com/BlueBrain/HighFive
